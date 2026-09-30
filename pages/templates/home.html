@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}{% if show_question %}{{ t.kicker }}{% else %}{{ t.home_title }}{% endif %} · Listen to Shafter{% endblock %}
+{% block body_class %}{% if show_question %}has-question{% endif %}{% endblock %}
+
+{% block content %}
+  {% if show_question %}
+  <section class="question" aria-labelledby="question-prompt">
+    <div class="question-inner">
+      <p class="kicker">{{ t.kicker }}</p>
+      <hr class="rule">
+      <h1 id="question-prompt">{{ t.prompt }}</h1>
+      {% if answered %}
+        <p class="thanks">{{ t.thanks }}</p>
+      {% else %}
+        <form method="post" action="{% url 'answer' %}">
+          {% csrf_token %}
+          {% if error %}<p class="form-error" role="alert">{{ t.error }}</p>{% endif %}
+          <label class="visually-hidden" for="answer">{{ t.answer_label }}</label>
+          <textarea id="answer" name="answer" required maxlength="4000"></textarea>
+          <div class="form-actions">
+            <button class="button button-light" type="submit">{{ t.submit }}</button>
+          </div>
+        </form>
+      {% endif %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="sheet work">
+    {% if show_question %}
+      <h2>{{ t.work_title }}</h2>
+    {% else %}
+      <h1>{{ t.home_title }}</h1>
+    {% endif %}
+    <hr class="rule">
+    <p class="lead">{{ t.intro }}</p>
+    <ol class="aims">
+      {% for title, detail in t.aims %}
+      <li>
+        <h3>{{ title }}</h3>
+        <p>{{ detail }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ t.about_title }} · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <h1 class="visually-hidden">{{ t.about_title }}</h1>
+  <img class="about-photo" src="{% static 'photo/about_header.jpg' %}" alt="{{ t.photo_alt }}">
+  <section class="mission">
+    <p>{{ t.mission }}</p>
+  </section>
+  <section class="bios">
+    {% for person in people %}
+    <article class="bio{% if person.flip %} bio-flip{% endif %}">
+      <img src="{% static person.image %}" alt="{{ person.alt }}">
+      <div class="bio-copy">
+        <h2>{{ person.name }}</h2>
+        <p class="role">{{ person.role }}</p>
+        {% for paragraph in person.paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+      </div>
+    </article>
+    {% endfor %}
+  </section>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t.posts_title }} · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="sheet">
+    <h1>{{ t.posts_title }}</h1>
+    <hr class="rule">
+    <p class="lead">{{ t.posts_intro }}</p>
+    <ol class="post-list">
+      {% for post in posts %}
+      <li>
+        <p class="post-date">{{ post.date }}</p>
+        <h2><a href="{% url 'post' post.slug %}">{{ post.title }}</a></h2>
+        <p>{{ post.excerpt }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="{{ t.html_lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{% block title %}Listen to Shafter{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <a class="skip" href="#content">{{ t.skip }}</a>
+  <header class="site-header">
+    <a class="wordmark" href="{% url 'home' %}">Listen to Shafter</a>
+    <nav class="site-nav" aria-label="{{ t.nav_label }}">
+      <a href="{% url 'home' %}" {% if page == "home" %}aria-current="page"{% endif %}>{{ t.nav_home }}</a>
+      <a href="{% url 'about' %}" {% if page == "about" %}aria-current="page"{% endif %}>{{ t.nav_about }}</a>
+      <a href="{% url 'posts' %}" {% if page == "posts" %}aria-current="page"{% endif %}>{{ t.nav_posts }}</a>
+    </nav>
+    <div class="header-tools">
+      <div class="lang" role="group" aria-label="{{ t.lang_en_label }} / {{ t.lang_es_label }}">
+        <a href="{% url 'set_language' %}?lang=en&amp;next={{ request.get_full_path|urlencode }}" {% if lang == "en" %}aria-current="true"{% endif %} lang="en" aria-label="{{ t.lang_en_label }}">EN</a>
+        <a href="{% url 'set_language' %}?lang=es&amp;next={{ request.get_full_path|urlencode }}" {% if lang == "es" %}aria-current="true"{% endif %} lang="es" aria-label="{{ t.lang_es_label }}">ES</a>
+      </div>
+      <a class="button button-light donate" href="{% url 'donate' %}" {% if page == "donate" %}aria-current="page"{% endif %}>{{ t.donate }}</a>
+    </div>
+  </header>
+  <main id="content">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-name">Listen to Shafter</p>
+      <p>{{ t.footer_place }}</p>
+      <p><a href="mailto:{{ t.footer_email }}">{{ t.footer_email }}</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t.donate_title }} · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <article class="sheet">
+    <h1>{{ t.donate_title }}</h1>
+    <hr class="rule">
+    <p class="lead">{{ t.donate_lead }}</p>
+    <h2>{{ t.supports_title }}</h2>
+    <ul class="supports">
+      {% for item in t.supports %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    <p>{{ t.tax }}</p>
+    <h2>{{ t.how_title }}</h2>
+    <p>{{ t.how_lead }}</p>
+    <div class="address">
+      <p class="mail-label">{{ t.mail_label }}</p>
+      {% for line in address %}
+      <p>{{ line }}</p>
+      {% endfor %}
+    </div>
+    <p class="form-actions">
+      <a class="button" href="{{ paypal_url }}" rel="noopener">{{ t.paypal }}</a>
+    </p>
+    <p class="note">{{ t.paypal_note }}</p>
+  </article>
+{% endblock %}

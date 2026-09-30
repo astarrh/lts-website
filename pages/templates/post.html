@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <article class="sheet">
+    <p class="post-date">{{ post.date }}</p>
+    <h1>{{ post.title }}</h1>
+    <hr class="rule">
+    {% for paragraph in post.paragraphs %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
+    <p class="back"><a href="{% url 'posts' %}">{{ t.back_posts }}</a></p>
+  </article>
+{% endblock %}
