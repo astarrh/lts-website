@@ -10,6 +10,7 @@ This is the list of decisions to settle before writing the new site. Each one ha
 - The public site uses one visual system on every page.
 - There is no program manager. Shafter Christmas Store and Friends of the Shafter Library have their own websites. Shafter Little Free Library Network and NeighborLab need their own builds, so adding or removing them is development work.
 - The homepage question has a start date and an end date. When no question covers today, that section is not on the page.
+- The theme starts from the current footer blue, `#1C2331`, with a muted gold used only as a small accent.
 - A blog is not part of the plan. There is no one to keep it up.
 
 ## Decide in this order
@@ -133,17 +134,19 @@ The current site mixes Django translations, a Spanish field on some survey text,
 
 The current pages do not share a system. The marketing pages, the survey app, the staff tools, and the email templates were built at different times, with different type, color, and spacing. Several homepage images are embedded in the page itself, including one loaded from a search-result thumbnail.
 
-**Proposal.** Decide the look before layout work, with a short brand sheet rather than a redesign of every old page:
+**Proposal.** The palette is the town’s blue and gold, held back so the pages stay quiet.
 
-- Logo, if you still use one.
-- Two colors plus black and white. One color for actions, one for headings.
-- One typeface for headings and one for text.
-- Real photographs you have rights to, or none. No borrowed images.
-- Four page shapes only: a reading page, a list of surveys, a question being answered, and the editor. The homepage is a reading page. The question region is present only when a question covers today.
+The blue is the one already in the footer, `#1C2331`. It is a deep navy, not a bright link blue. It is the header, the footer, the headings, and the buttons. Button text is white.
 
-The editor uses those same shapes, so a published page looks like the draft.
+The gold is `#C4A35A`, a muted shade rather than a bright yellow. It shows up in a few places only: a short rule, the hover on a header link, and the focus outline. It does not fill a section, a button, or a banner. It is also too light to use as paragraph text on a white page, so body text stays navy.
 
-**Bring to the next pass.** Any logo file, colors you want kept, and two or three sites whose tone feels right for Listen to Shafter. If you have none, the build uses a plain system and you can restyle it without changing the workflows.
+The page background is white. Photography, when a page has any, is a picture you have rights to. The current homepage images are not reused.
+
+One typeface for headings and one for text are still open. So is the logo, if you still use one.
+
+Four page shapes: a reading page, a list of surveys, a question being answered, and the editor. The homepage is a reading page. The question region is present only when a question covers today. The editor uses those same shapes, so a published page looks like the draft.
+
+**Say if this is wrong.** If `#C4A35A` feels too brown or too quiet next to the navy, the next step is a different gold, still used in those same small places.
 
 ### 8. What happens to the old responses?
 
@@ -182,6 +185,6 @@ Little Free Library Network and NeighborLab are separate builds. Each one starts
 - [ ] Decision 4 stands, or you have required resident identity.
 - [ ] Decision 5 stands.
 - [ ] Decision 6 stands, or Spanish is explicitly optional.
-- [ ] Decision 7 has at least a working palette, even a temporary one.
+- [ ] Decision 7 stands, or you have named a different gold.
 - [ ] Decision 8 stands.
 - [ ] The Spaces key, database password, mailbox password, and Django secret from the old repository have been rotated, and that repository is private.
