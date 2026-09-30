@@ -54,7 +54,7 @@ The old product also has newsletters, a blog, project pages with events, a donat
 | Home, about, and ordinary pages | The survey application: many questions, a link or a code, and reviewing a whole survey |
 | Posts an editor can publish | Little Free Library Network |
 | The Current Question, with start and end dates, and a readout of answers | NeighborLab |
-| A donor page: what a gift supports, and how to give it | Newsletter, event registration, a payment flow, a contact database |
+| A donor page: what a gift supports, and how to give it | Newsletter, a payment flow, and the Networks tool: event attendance and a private map of community relationships |
 | English and Spanish on those pages | |
 | Editor accounts | |
 
@@ -92,6 +92,14 @@ Opening the site on that question is intentional. Listen to Shafter asks before 
 - When today falls in no range, the question is absent. The site opens on the work. There is no empty box, no “check back” line, and no layout waiting for a prompt that is not there.
 
 A survey with many questions, access codes, and a builder stays a separate application. This site does not grow one in disguise.
+
+### 3c. Networks, later
+
+The Networks tile on the old staff screen was the door into Contacts. That app mixed two jobs: tracking who attended an event and what they contributed, and mapping people in town so you could see who to connect.
+
+The part that exists is a private contact book. A person can have a name, phone, email, address, neighborhood, and projects. A log on that person can record notes, hours, dollars, an event, and whether the conversation went well. The contact card also shows relations, such as “Sister to Rafael Gomez,” but those lines are written into the template. Nothing in the database links one person to another.
+
+Both jobs would help later. Neither is part of this version. When they are built, they stay a private tool for an editor. They are not a public page.
 
 ### 4. What is the donor page?
 
