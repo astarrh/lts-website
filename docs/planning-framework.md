@@ -148,6 +148,26 @@ Four page shapes: a reading page, a list of surveys, a question being answered, 
 
 **Say if this is wrong.** If `#C4A35A` feels too brown or too quiet next to the navy, the next step is a different gold, still used in those same small places.
 
+### 7a. What happens to the about page?
+
+The about page is the one current layout worth keeping. It runs in a straight line: a town photograph, a statement of what Listen to Shafter is, then the three directors, each with a portrait beside two short paragraphs. Katie’s text sits to the right of her photo, Melissa’s to the left, Adam’s to the right. On a phone, the photo comes first for each person.
+
+**Keep**
+
+- That sequence.
+- The sidewalk photograph of neighbors and children drawing in chalk. It opens the page on its own, full width, with no card on top of it.
+- The three portraits: Katie outside the corrugated building, Melissa in the graduation cap, Adam under the tree.
+- The facts in each biography: years in town, the Christmas Store and Little Free Library, Citizen of the Year, Grimmway Academy, the Learning Center, Iglesia Compañerismo Cristiano, the Cotton Research Station, Self-Help Enterprises, the farming family, and the degrees.
+
+**Change**
+
+- The Margaret Wheatley quotation comes off. It is a general line about community, it is English only, and it covers the photograph.
+- The black band behind the opening paragraph becomes the navy `#1C2331`.
+- The opening paragraph is rewritten in plain sentences. The current wording — “comprehensive community benefit organization,” “holistic approach,” “empirical transformation” — does not sound like the rest of the site. The facts stay: founded in 2018, literacy and education, public participation, and programs shaped by conversation with neighbors. The Spanish version is rewritten at the same time.
+- The biographies lose the stock praise (“tireless advocate,” “well-respected agent for positive change”) and keep the concrete sentences. Spanish biographies are still empty in the current translation file, so they have to be written before the page is published.
+
+The layout stays fixed. An editor can change the paragraphs and replace a portrait. Adding another person uses the same row. This page is not a freeform body, and it is not a program record.
+
 ### 8. What happens to the old responses?
 
 The production database and the old fixture file hold real answers, emails, and phone numbers. The fixture file also holds password hashes and must not be copied into this repository.
