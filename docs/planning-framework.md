@@ -22,8 +22,8 @@ The current site tries to serve residents, staff, newsletter subscribers, donors
 
 **Proposal.** Two people, for the first version.
 
-- A resident, who can read the site and answer a survey in English or Spanish, with no account.
-- A staff editor, who can change the public site and run surveys.
+- A resident, who can read the site, see current programs, answer the homepage question when one is scheduled, and take a survey, in English or Spanish, with no account.
+- A staff editor, who can change the public site, manage programs, and run surveys.
 
 Drop the researcher role unless someone still sits down and codes open-ended answers with the weighted consensus tool. That tool is its own product: competency levels, codes, notes, and a resolution score. It is the hardest process in the old app, and it is separate from “read what people said.”
 
@@ -138,7 +138,7 @@ Theme coding, quotes pulled for a report, and charts wait until the read-and-exp
 
 The current site mixes Django translations, a Spanish field on some survey text, and a language toggle that does not cover every screen. Some error messages have the languages swapped.
 
-**Proposal.** English and Spanish are both required before a page or a survey can be published. The editor sees the two languages side by side. The public site has one control that switches the whole page. A draft may be saved with one language missing. Publish stays disabled until both are filled in.
+**Proposal.** English and Spanish are both required before a page, a program, a homepage question, or a survey can be published. The editor sees the two languages side by side. The public site has one control that switches the whole page. A draft may be saved with one language missing. Publish stays disabled until both are filled in.
 
 **Say if this is wrong.** If some pages are English-only, the rule becomes “Spanish is optional, and the language switch hides anything that has no Spanish text.”
 
