@@ -7,12 +7,12 @@ This is the list of decisions to settle before writing the new site. Each one ha
 - The new site is a new repository. Bitbucket `astarrh/listen` stays private and is only a reference.
 - The old application is not upgraded in place.
 - The site is for community residents. Its job is to share the work. Donors have a page of their own.
-- A person who does not write code must be able to publish those pages.
-- Survey taking is a separate application. It is not part of this site.
+- A person who does not write code must be able to publish pages, write posts, schedule the Current Question, and read the answers.
+- A full survey, with many questions and access codes, is a separate application. It is not part of this site.
+- When a Current Question covers today, it is the first thing on the site and it takes the opening view. Listening comes before the rest of the page. When none covers today, the site opens on the work, with no empty question area.
 - The public site uses one visual system on every page.
 - There is no program manager. Shafter Christmas Store and Friends of the Shafter Library have their own websites. Shafter Little Free Library Network and NeighborLab need their own builds, so adding or removing them is development work.
 - The theme starts from the current footer blue, `#1C2331`, with a muted gold used only as a small accent.
-- A blog is not part of the plan. There is no one to keep it up.
 
 ## Decide in this order
 
@@ -24,7 +24,7 @@ The current site tries to serve residents, staff, newsletter subscribers, donors
 
 **Decided.** Residents first. The site shares the work with them. Donors are the second audience, and they get a page rather than a detour through the resident pages.
 
-A staff editor publishes the pages. Residents and donors do not need accounts.
+A staff editor publishes the pages, the posts, and the Current Question. A resident can answer that question when one is scheduled. Residents and donors do not need accounts.
 
 The researcher role stays out. Coding written answers was its own product, and it leaves with the survey application.
 
@@ -32,11 +32,14 @@ The researcher role stays out. Coding written answers was its own product, and i
 
 The old staff screen offers Surveys, Projects, Networks, Blog, Newsletter, and Question of the Week. Surveys and Blog go somewhere. The other four tiles do nothing. Homepage sentences, donate copy, and signup copy live in numbered slots. Project photos on the homepage are pasted into the template. That is why the theme drifts and why small edits need a developer.
 
-**Proposal.** The editor can do these three things, on a phone-sized screen as well as a laptop:
+**Proposal.** The editor can do these six things, on a phone-sized screen as well as a laptop:
 
 1. Edit a public page: title, summary, body, one image, and a Spanish version of the text. Save a draft, then publish. A link to another site, such as the Christmas Store, is just a link in that page.
 2. Edit the donor page the same way. It says what a gift supports and how to give it. It does not take a payment.
-3. Invite another editor, or remove one.
+3. Write a post: title, body, one image, and Spanish text. Save a draft, then publish.
+4. Schedule the Current Question. It has a prompt in English and Spanish, a start date, and an end date. It is not tied to a calendar week.
+5. Open a readout of answers for any scheduled question: the words people wrote, and when. Download that readout as a spreadsheet.
+6. Invite another editor, or remove one.
 
 If a task is not on that list, it waits.
 
@@ -44,18 +47,20 @@ If a task is not on that list, it waits.
 
 The old product also has newsletters, a blog, project pages with events, a donate page, a contact log, and the researcher coding desk. The homepage project row is four pictures pasted into the template: Christmas Store, Día del Niño, Neighborhood Surveys, and Little Free Library.
 
-**Proposal.** The first version is a public site that explains the work, plus a donor page.
+**Proposal.** The first version shares the work, keeps a Current Question in front when one is scheduled, and gives donors a page.
 
 | In the first version | A separate effort, when its own steps are written down |
 | --- | --- |
-| Home, about, and ordinary pages | The survey application: writing questions, sharing a link or code, and reading answers |
-| A donor page: what a gift supports, and how to give it | Little Free Library Network |
-| English and Spanish on those pages | NeighborLab |
-| Editor accounts | Newsletter, event registration, a payment flow, a contact database |
+| Home, about, and ordinary pages | The survey application: many questions, a link or a code, and reviewing a whole survey |
+| Posts an editor can publish | Little Free Library Network |
+| The Current Question, with start and end dates, and a readout of answers | NeighborLab |
+| A donor page: what a gift supports, and how to give it | Newsletter, event registration, a payment flow, a contact database |
+| English and Spanish on those pages | |
+| Editor accounts | |
 
 Home still explains the work: name community strengths, support local leaders with better information, name hardships, connect people who want to help, and listen to businesses. That copy can be rewritten in the editor.
 
-A blog is not in either column. A screen for adding and removing programs is not in either column. Taking a survey is not in either column of this site.
+A screen for adding and removing programs is not in either column. A multi-question survey is not part of this site.
 
 ### 3a. Where the programs live
 
@@ -72,13 +77,21 @@ Día del Niño and Neighborhood Surveys are pictures on the current homepage. Th
 
 There is no shared program record. Little Free Library Network and NeighborLab do not share a setup, so a manager cannot add or remove them without development work. Building a manager for that would only wrap the same technical job.
 
-### 3b. Where surveys go
+### 3b. The Current Question
 
-The current site is also a survey tool: question types, access codes, a builder, response review, and a homepage question that has stayed up for years. That tool is a product of its own. Putting a smaller copy of it on this site would bring the stale-question problem back, and it would pull the first version away from sharing the work.
+The old site calls this the Question of the Week. The name goes. A question can run for a few days or for a month. It is the Current Question.
 
-**Decided.** This site does not collect answers. Writing questions, opening them for a date range, sharing a link or a code, and reading responses belong to a survey application built later, on its own. The date-range rule still holds there: a question needs a start and an end, and a day with no question shows no question section.
+Opening the site on that question is intentional. Listen to Shafter asks before it tells. When a question covers today, it takes the first screen: the prompt, a place to answer, and nothing else competing with it. The rest of the site comes after.
 
-Until that application exists, the public site has no survey block and no “take the survey” button. A later link can point to it once it is real.
+**Rules**
+
+- The editor writes the prompt in English and Spanish and sets a start date and an end date. It cannot be published without both dates.
+- Two ranges cannot overlap. The editor gets a clear message and the new one is not saved.
+- A resident can answer without an account. One answer is tied to the browser, so a refresh does not file a second one.
+- The editor opens a readout for that question, or for an earlier one: each answer, and the time it arrived. They can download the same list as a spreadsheet. There is no coding, no scoring, and no chart.
+- When today falls in no range, the question is absent. The site opens on the work. There is no empty box, no “check back” line, and no layout waiting for a prompt that is not there.
+
+A survey with many questions, access codes, and a builder stays a separate application. This site does not grow one in disguise.
 
 ### 4. What is the donor page?
 
@@ -90,7 +103,7 @@ Donors are part of the audience, and the way to give should not be a payment for
 
 The current site mixes Django translations, a Spanish field on some survey text, and a language toggle that does not cover every screen. Some error messages have the languages swapped.
 
-**Proposal.** English and Spanish are both required before a page can be published, including the donor page and the about page. The editor sees the two languages side by side. The public site has one control that switches the whole page. A draft may be saved with one language missing. Publish stays disabled until both are filled in.
+**Proposal.** English and Spanish are both required before a page, a post, or a Current Question can be published. That includes the donor page and the about page. The editor sees the two languages side by side. The public site has one control that switches the whole page. A draft may be saved with one language missing. Publish stays disabled until both are filled in.
 
 **Say if this is wrong.** If some pages are English-only, the rule becomes “Spanish is optional, and the language switch hides anything that has no Spanish text.”
 
@@ -108,7 +121,7 @@ The page background is white. Photography, when a page has any, is a picture you
 
 One typeface for headings and one for text are still open. So is the logo, if you still use one.
 
-Three page shapes: a reading page, the about page, and the editor. Home and the donor page are reading pages. The editor uses those same shapes, so a published page looks like the draft.
+The homepage has two finished shapes. With a Current Question, the first screen is the prompt and the answer field, in the navy, and the rest of the site follows. With no Current Question, that screen is gone and the page begins with the work. Posts are ordinary reading pages, listed newest first. Home, the donor page, and a post share one reading shape. The about page keeps its own sequence. The editor uses those same shapes, so a published page looks like the draft.
 
 **Say if this is wrong.** If `#C4A35A` feels too brown or too quiet next to the navy, the next step is a different gold, still used in those same small places.
 
@@ -136,9 +149,9 @@ The layout stays fixed. An editor can change the paragraphs and replace a portra
 
 The production database and the old fixture file hold real answers, emails, and phone numbers. The fixture file also holds password hashes and must not be copied into this repository.
 
-**Proposal.** The new site starts empty of answers. Before the old host is shut off, export surveys and answers to spreadsheets and store those somewhere private, for the future survey application. Rewrite the public pages in the new editor instead of migrating the old slot-based copy. Resident passwords are not imported. Editors get new accounts.
+**Proposal.** The new site starts empty of answers. New answers to the Current Question are read from this site’s readout. Before the old host is shut off, export the old surveys and answers to spreadsheets and store those somewhere private, for the future survey application. Rewrite the public pages in the new editor instead of migrating the old slot-based copy. Resident passwords are not imported. Editors get new accounts.
 
-Past surveys are not browsed from this site’s editor.
+Old surveys are not browsed from this site’s editor.
 
 ### 9. Where does the new site run?
 
@@ -148,8 +161,7 @@ The old site is Django on PythonAnywhere, with files on DigitalOcean Spaces and 
 
 ## Not in the plan
 
-- Survey taking, response review, and the homepage question. Those belong to a separate survey application.
-- A blog. Nothing is set up to write it or keep it current.
+- A multi-question survey, with access codes and a builder. That is a separate application.
 - A program manager. Adding or removing an on-site program takes development work.
 - Researcher coding and consensus scoring. That goes with the survey application.
 - Copying the old homepage pictures, including Día del Niño and Neighborhood Surveys.
@@ -157,9 +169,9 @@ The old site is Django on PythonAnywhere, with files on DigitalOcean Spaces and 
 
 ## First version, once the proposals stand
 
-A resident can open the site in English or Spanish and read the work. A donor can open one page and see what a gift supports and how to give it.
+A resident can open the site in English or Spanish. When a Current Question covers today, that question is the first screen. When it does not, the site opens on the work. A resident can read posts. A donor can open one page and see what a gift supports and how to give it.
 
-An editor can sign in and do the three tasks in decision 2, without asking a developer to change a template, a translation file, or a database row.
+An editor can sign in and do the six tasks in decision 2, without asking a developer to change a template, a translation file, or a database row.
 
 The survey application, Little Free Library Network, and NeighborLab are separate builds. Each one starts when its steps are written down.
 
