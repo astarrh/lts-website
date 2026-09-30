@@ -6,7 +6,7 @@ This is the list of decisions to settle before writing the new site. Each one ha
 
 - The new site’s code lives in a GitHub repository. Bitbucket `astarrh/listen` stays private and is only a reference for the old app. GitHub is the source repository. Where the public site is served is still a separate choice.
 - The old application is not upgraded in place.
-- The site is for community residents. Its job is to share the work. Donors have a page of their own.
+- The site is for community residents. Its job is to share the work. Donors have a page of their own, reached by a Donate button in the header on every screen.
 - A person who does not write code can write posts, schedule the Current Question, and read the answers. Home, about, and the donor page are part of the site, and changing them is development work, except the lines that say how to give.
 - A full survey, with many questions and access codes, is a separate application. It is not part of this site.
 - When a Current Question covers today, it is the first thing on the site and it takes the opening view. Listening comes before the rest of the page. When none covers today, the site opens on the work, with no empty question area.
@@ -106,7 +106,9 @@ Both jobs would help later. Neither is part of this version. When they are built
 
 Donors are part of the audience, and the way to give should not be a payment form buried in the first version.
 
-**Decided.** The donor page has a fixed place in the header. It says what a gift supports and how to give it: an address, a check, or a link to a processor you already use. The editor can change those how-to-give lines, because an address or a payment link changes without a new design. The sentences about what a gift supports are written with the site. The page does not charge a card and does not create a donor account.
+**Decided.** A Donate button sits in the header on every screen, including the phone layout and the screen where a Current Question takes the first view. The header stays visible there. The button is part of the site chrome, and the question still has the rest of that first screen to itself. The label is Donate in English and Donar in Spanish, and it is written with the site. The button opens the donor page. It does not start a payment.
+
+The donor page says what a gift supports and how to give it: an address, a check, or a link to a processor you already use. The editor can change those how-to-give lines, because an address or a payment link changes without a new design. The sentences about what a gift supports are written with the site. The page does not charge a card and does not create a donor account.
 
 ### 5. How is bilingual copy handled?
 
@@ -122,7 +124,9 @@ The current pages do not share a system. The marketing pages, the survey app, th
 
 **Proposal.** The palette is the town’s blue and gold, held back so the pages stay quiet.
 
-The blue is the one already in the footer, `#1C2331`. It is a deep navy, not a bright link blue. It is the header, the footer, the headings, and the buttons. Button text is white.
+The blue is the one already in the footer, `#1C2331`. It is a deep navy, not a bright link blue. It is the header, the footer, the headings, and the buttons on the white page. Button text on those page buttons is white.
+
+The Donate button is the exception, because it sits on the navy header. It is a white button with navy text, so it reads as a button against that bar. Gold still does not fill it.
 
 The gold is `#C4A35A`, a muted shade rather than a bright yellow. It shows up in a few places only: a short rule, the hover on a header link, and the focus outline. It does not fill a section, a button, or a banner. It is also too light to use as paragraph text on a white page, so body text stays navy.
 
@@ -130,7 +134,7 @@ The page background is white. Photography, when a page has any, is a picture you
 
 One typeface for headings and one for text are still open. So is the logo, if you still use one.
 
-The homepage has two finished shapes. With a Current Question, the first screen is the prompt and the answer field, in the navy, and the rest of the site follows. With no Current Question, that screen is gone and the page begins with the work. Posts are ordinary reading pages, listed newest first. Home, the donor page, and a post share one reading shape. The about page keeps its own sequence. A published post uses that reading shape, so it looks like the draft.
+The homepage has two finished shapes. With a Current Question, the first screen is the prompt and the answer field, in the navy, and the rest of the site follows. The header, with the Donate button, stays above that screen. With no Current Question, that screen is gone and the page begins with the work. Posts are ordinary reading pages, listed newest first. Home, the donor page, and a post share one reading shape. The about page keeps its own sequence. A published post uses that reading shape, so it looks like the draft.
 
 **Say if this is wrong.** If `#C4A35A` feels too brown or too quiet next to the navy, the next step is a different gold, still used in those same small places.
 
@@ -180,7 +184,7 @@ The old site is Django on PythonAnywhere, with files on DigitalOcean Spaces and 
 
 ## First version, once the proposals stand
 
-A resident can open the site in English or Spanish. When a Current Question covers today, that question is the first screen. When it does not, the site opens on the work. A resident can read posts. A donor can open one page and see what a gift supports and how to give it.
+A resident can open the site in English or Spanish. When a Current Question covers today, that question is the first screen. When it does not, the site opens on the work. A Donate button is in the header on every screen and opens the donor page. A resident can read posts. A donor can see what a gift supports and how to give it.
 
 An editor can sign in and do the three tasks in decision 2, and can update the how-to-give lines, without asking a developer to change a template, a translation file, or a database row.
 
