@@ -6,9 +6,9 @@ This is the list of decisions to settle before writing the new site. Each one ha
 
 - The new site is a new repository. Bitbucket `astarrh/listen` stays private and is only a reference.
 - The old application is not upgraded in place.
-- A person who does not write code must be able to publish pages, manage programs, schedule the homepage question, build surveys, and read responses.
+- A person who does not write code must be able to publish pages, schedule the homepage question, build surveys, and read responses.
 - The public site uses one visual system on every page.
-- Programs are records an editor can add, edit, reorder, and remove. Shafter Christmas Store and Friends of the Shafter Library link to their own websites. Shafter Little Free Library Network and NeighborLab live on this site.
+- There is no program manager. Shafter Christmas Store and Friends of the Shafter Library have their own websites. Shafter Little Free Library Network and NeighborLab need their own builds, so adding or removing them is development work.
 - The homepage question has a start date and an end date. When no question covers today, that section is not on the page.
 - A blog is not part of the plan. There is no one to keep it up.
 
@@ -22,8 +22,8 @@ The current site tries to serve residents, staff, newsletter subscribers, donors
 
 **Proposal.** Two people, for the first version.
 
-- A resident, who can read the site, see current programs, answer the homepage question when one is scheduled, and take a survey, in English or Spanish, with no account.
-- A staff editor, who can change the public site, manage programs, and run surveys.
+- A resident, who can read the site, answer the homepage question when one is scheduled, and take a survey, in English or Spanish, with no account.
+- A staff editor, who can change the public site and run surveys.
 
 Drop the researcher role unless someone still sits down and codes open-ended answers with the weighted consensus tool. That tool is its own product: competency levels, codes, notes, and a resolution score. It is the hardest process in the old app, and it is separate from “read what people said.”
 
@@ -33,15 +33,14 @@ Drop the researcher role unless someone still sits down and codes open-ended ans
 
 The old staff screen offers Surveys, Projects, Networks, Blog, Newsletter, and Question of the Week. Surveys and Blog go somewhere. The other four tiles do nothing. Homepage sentences, donate copy, and signup copy live in numbered slots. Project photos on the homepage are pasted into the template. That is why the theme drifts and why small edits need a developer.
 
-**Proposal.** The editor can do these seven things, on a phone-sized screen as well as a laptop:
+**Proposal.** The editor can do these six things, on a phone-sized screen as well as a laptop:
 
-1. Edit a public page: title, summary, body, one image, and a Spanish version of the text. Save a draft, then publish.
-2. Add, edit, reorder, or remove a program. Point it at another website, or at a page on this site.
-3. Schedule the homepage question with a start date and an end date.
-4. Create a survey, add questions, reorder them, write the Spanish text, and set it to open or closed.
-5. Copy a link or an access code and send it out.
-6. Open a survey or the homepage question and read each response, then download them as a spreadsheet.
-7. Invite another editor, or remove one.
+1. Edit a public page: title, summary, body, one image, and a Spanish version of the text. Save a draft, then publish. A link to another site, such as the Christmas Store, is just a link in that page.
+2. Schedule the homepage question with a start date and an end date.
+3. Create a survey, add questions, reorder them, write the Spanish text, and set it to open or closed.
+4. Copy a link or an access code and send it out.
+5. Open a survey or the homepage question and read each response, then download them as a spreadsheet.
+6. Invite another editor, or remove one.
 
 If a task is not on that list, it waits.
 
@@ -49,49 +48,37 @@ If a task is not on that list, it waits.
 
 The old product also has newsletters, a blog, project pages with events, a donate page, a contact log, and the researcher coding desk. The homepage project row is four pictures pasted into the template: Christmas Store, Día del Niño, Neighborhood Surveys, and Little Free Library.
 
-**Proposal.** The first version is the public site, a program list the editor controls, a scheduled homepage question, and surveys.
+**Proposal.** The first version is the public site, a scheduled homepage question, and surveys.
 
 | In the first version | Later, only if a real workflow shows up |
 | --- | --- |
-| Home, about, and ordinary pages | Event registration and project signups |
-| A program an editor can add or remove | A custom tool for a single program, once that tool is described |
-| English and Spanish on those pages | A designed email newsletter |
-| Homepage question with a start and end date | Charts and dashboards |
-| Create, edit, open, and close a survey | Accounts for residents |
-| Question types already in use: short text, long text, yes/no, 1–10, choose one, choose many | Coding, tagging, and researcher consensus |
-| Public link, plus an optional access code | Contact database, donate flow |
-| Read responses and export a spreadsheet | |
+| Home, about, and ordinary pages | A custom build for Little Free Library Network, once its steps are written down |
+| English and Spanish on those pages | A custom build for NeighborLab, once its steps are written down |
+| Homepage question with a start and end date | Event registration, newsletter, donate flow |
+| Create, edit, open, and close a survey | Charts and dashboards |
+| Question types already in use: short text, long text, yes/no, 1–10, choose one, choose many | Accounts for residents |
+| Public link, plus an optional access code | Coding, tagging, and researcher consensus |
+| Read responses and export a spreadsheet | Contact database |
 | Editor accounts | |
 
 Home still explains the work: name community strengths, support local leaders with better information, name hardships, connect people who want to help, and listen to businesses. That copy can be rewritten in the editor.
 
-A blog is not in either column.
+A blog is not in either column. A screen for adding and removing programs is not in either column.
 
-### 3a. What is a program?
+### 3a. Where the programs live
 
-Listen to Shafter has several programs. They should not be baked into the homepage.
+These programs stay on the list so the first version does not quietly rebuild them.
 
-| Program | Where it lives |
+| Program | What happens |
 | --- | --- |
-| Shafter Christmas Store | Its own website. This site links to it. |
-| Friends of the Shafter Library | Will have its own website. This site links to it once that address exists. |
-| Shafter Little Free Library Network | A feature on this site. |
-| NeighborLab | A new program. A feature on this site. |
+| Shafter Christmas Store | Stays on its own website. This site can mention it with a normal link in a page. |
+| Friends of the Shafter Library | Will have its own website. Same as the Christmas Store: a link, when the address exists. |
+| Shafter Little Free Library Network | Needs its own feature. That is a separate build, after the steps are written down. |
+| NeighborLab | Same as the Little Free Library Network. |
 
-Día del Niño and Neighborhood Surveys are on the current homepage and are not in this list. They come back only if an editor adds them as programs.
+Día del Niño and Neighborhood Surveys are pictures on the current homepage. They are not carried over.
 
-**Proposal.** Every program is the same kind of record:
-
-- Name, short description, one image, and Spanish text.
-- A place in the order on the public list.
-- A destination: an address on another website, or a page on this site.
-- Draft or published. Removing it, or returning it to draft, takes it off the public site. The list closes up. No empty card remains.
-
-Christmas Store and Friends of the Shafter Library are the external kind. Little Free Library Network and NeighborLab are the on-site kind. An editor can change that later, or add a fifth program, without a developer.
-
-A program page is a normal page tied to that program. It is not a separate design.
-
-**Still open.** “A feature” for Little Free Library Network and for NeighborLab means more than a page, and that work is not described yet. The first version ships the program record and a page the editor writes. A map, a catalog, a signup, or anything else waits until you describe the steps a resident and an editor actually take. Name those steps before that feature is built. Until then, those two programs are pages.
+There is no shared program record. Little Free Library Network and NeighborLab do not share a setup, so a manager cannot add or remove them without development work. Building a manager for that would only wrap the same technical job.
 
 ### 3b. How does the homepage question stay current?
 
@@ -138,7 +125,7 @@ Theme coding, quotes pulled for a report, and charts wait until the read-and-exp
 
 The current site mixes Django translations, a Spanish field on some survey text, and a language toggle that does not cover every screen. Some error messages have the languages swapped.
 
-**Proposal.** English and Spanish are both required before a page, a program, a homepage question, or a survey can be published. The editor sees the two languages side by side. The public site has one control that switches the whole page. A draft may be saved with one language missing. Publish stays disabled until both are filled in.
+**Proposal.** English and Spanish are both required before a page, a homepage question, or a survey can be published. The editor sees the two languages side by side. The public site has one control that switches the whole page. A draft may be saved with one language missing. Publish stays disabled until both are filled in.
 
 **Say if this is wrong.** If some pages are English-only, the rule becomes “Spanish is optional, and the language switch hides anything that has no Spanish text.”
 
@@ -152,7 +139,7 @@ The current pages do not share a system. The marketing pages, the survey app, th
 - Two colors plus black and white. One color for actions, one for headings.
 - One typeface for headings and one for text.
 - Real photographs you have rights to, or none. No borrowed images.
-- Four page shapes only: a reading page, a list (programs or surveys), a question being answered, and the editor. The homepage is a reading page with two optional regions, programs and the question. Either region can be absent.
+- Four page shapes only: a reading page, a list of surveys, a question being answered, and the editor. The homepage is a reading page. The question region is present only when a question covers today.
 
 The editor uses those same shapes, so a published page looks like the draft.
 
@@ -175,23 +162,23 @@ The old site is Django on PythonAnywhere, with files on DigitalOcean Spaces and 
 ## Not in the plan
 
 - A blog. Nothing is set up to write it or keep it current.
+- A program manager. Adding or removing an on-site program takes development work.
 - Researcher coding and consensus scoring, unless you say that work still happens.
-- Copying the old homepage pictures, including Día del Niño and Neighborhood Surveys, unless an editor adds them back as programs.
+- Copying the old homepage pictures, including Día del Niño and Neighborhood Surveys.
 
 ## First version, once the proposals stand
 
-A resident can open the site in English or Spanish, read the pages, see the programs an editor has published, answer the homepage question when one is scheduled, and submit a survey from a link or a code. On a day with no scheduled question, the page simply has no question section.
+A resident can open the site in English or Spanish, read the pages, answer the homepage question when one is scheduled, and submit a survey from a link or a code. On a day with no scheduled question, the page simply has no question section.
 
-An editor can sign in and do the seven tasks in decision 2, without asking a developer to change a template, a translation file, or a database row.
+An editor can sign in and do the six tasks in decision 2, without asking a developer to change a template, a translation file, or a database row.
 
-A custom Little Free Library or NeighborLab tool is a later version, and it starts only after the steps for that program are written down.
+Little Free Library Network and NeighborLab are separate builds. Each one starts when its steps are written down.
 
 ## Before the first build
 
 - [ ] Decision 1 stands, or you have named the extra person and their one task.
 - [ ] Decision 2 stands.
 - [ ] Decision 3 stands, including the “later” column.
-- [ ] The program list in decision 3a is complete.
 - [ ] Decision 4 stands, or you have required resident identity.
 - [ ] Decision 5 stands.
 - [ ] Decision 6 stands, or Spanish is explicitly optional.
