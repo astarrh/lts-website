@@ -4,7 +4,7 @@ This is the list of decisions to settle before writing the new site. Each one ha
 
 ## Already decided
 
-- The new site is a new repository. Bitbucket `astarrh/listen` stays private and is only a reference.
+- The new site’s code lives in a GitHub repository. Bitbucket `astarrh/listen` stays private and is only a reference for the old app. GitHub is the source repository. Where the public site is served is still a separate choice.
 - The old application is not upgraded in place.
 - The site is for community residents. Its job is to share the work. Donors have a page of their own.
 - A person who does not write code must be able to publish pages, write posts, schedule the Current Question, and read the answers.
@@ -157,7 +157,7 @@ Old surveys are not browsed from this site’s editor.
 
 The old site is Django on PythonAnywhere, with files on DigitalOcean Spaces and mail through Gmail. Those credentials were in the public repository and need to be rotated regardless of this rebuild.
 
-**Proposal.** Leave the host undecided until the first version above is accepted. The requirements that matter are ordinary ones: environment variables for secrets, a database you can back up, and a way for you to publish without editing a server by hand. Hosting does not change the pages or the editor.
+**Proposal.** Leave the web host undecided until the first version above is accepted. GitHub holds the code. It does not, by that decision, serve the public site. The requirements that matter are ordinary ones: environment variables for secrets, a database you can back up, and a way for you to publish without editing a server by hand. The web host does not change the pages or the editor.
 
 ## Not in the plan
 
