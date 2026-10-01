@@ -11,13 +11,15 @@
       {% for program in programs %}
       <article class="program">
         <div class="logo-slot" aria-hidden="true">{{ t.logo_placeholder }}</div>
-        <h2>{{ program.name }}</h2>
-        {% for paragraph in program.paragraphs %}
-        <p>{{ paragraph }}</p>
-        {% endfor %}
-        {% if program.link %}
-        <p class="program-link"><a href="{{ program.link }}" rel="noopener">{{ program.link_label }}</a></p>
-        {% endif %}
+        <div class="program-copy">
+          <h2>{{ program.name }}</h2>
+          {% for paragraph in program.paragraphs %}
+          <p>{{ paragraph }}</p>
+          {% endfor %}
+          {% if program.link %}
+          <p class="program-link"><a href="{{ program.link }}" rel="noopener">{{ program.link_label }}</a></p>
+          {% endif %}
+        </div>
       </article>
       {% endfor %}
     </div>

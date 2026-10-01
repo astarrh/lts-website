@@ -74,7 +74,7 @@ These programs stay on the list so the first version does not quietly rebuild th
 | Shafter Little Free Library Network | Needs its own feature. That is a separate build, after the steps are written down. |
 | NeighborLab | Same as the Little Free Library Network. |
 
-The first version has a projects page that names these four, in a two-by-two grid, with a placeholder where each logo will go. It is written with the site, the same way home and about are. The Christmas Store links to its own website. Friends of the Shafter Library links to the newsletter they publish with the library. The Little Free Library Network is introduced there. NeighborLab is named, and its description is “Coming Soon!” Their own tools stay a later build.
+The first version has a projects page that names these four, in a two-by-two grid. Each logo is a normal size and sits to the left of that program’s text, including on a phone. It is written with the site, the same way home and about are. The Christmas Store links to its own website. Friends of the Shafter Library links to the newsletter they publish with the library. The Little Free Library Network is introduced there. NeighborLab is named, and its description is “Coming Soon!” Their own tools stay a later build.
 
 Día del Niño and Neighborhood Surveys are pictures on the current homepage. They are not carried over.
 
