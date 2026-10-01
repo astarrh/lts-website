@@ -46,8 +46,12 @@ COPY = {
         "skip": "Skip to content",
         "nav_label": "Sections",
         "nav_home": "Home",
+        "nav_projects": "Projects",
         "nav_about": "About",
         "nav_posts": "Posts",
+        "projects_title": "Projects",
+        "projects_intro": "Listen to Shafter works through four programs. This page is where to find them.",
+        "logo_placeholder": "Logo",
         "donate": "Donate",
         "lang_en": "EN",
         "lang_es": "ES",
@@ -114,8 +118,12 @@ COPY = {
         "skip": "Saltar al contenido",
         "nav_label": "Secciones",
         "nav_home": "Inicio",
+        "nav_projects": "Proyectos",
         "nav_about": "Nosotros",
         "nav_posts": "Publicaciones",
+        "projects_title": "Proyectos",
+        "projects_intro": "Listen to Shafter trabaja a través de cuatro programas. Esta página es donde se encuentran.",
+        "logo_placeholder": "Logo",
         "donate": "Donar",
         "lang_en": "EN",
         "lang_es": "ES",
@@ -238,6 +246,73 @@ PEOPLE = [
                 "Adam Starrh creció en una familia agricultora de Shafter. Quiere que los vecinos participen desde el principio en cualquier plan que afecte al pueblo, y que ese trabajo muestre resultados que la gente pueda ver.",
                 "Obtuvo un MBA en desarrollo económico de Eastern University. El programa cubrió administración de empresas, desarrollo comunitario, investigación comunitaria, antropología y planificación de programas. Regresó para usar esa formación aquí.",
             ],
+        },
+    },
+]
+
+PROGRAMS = [
+    {
+        "name": {
+            "en": "Shafter Christmas Store",
+            "es": "Tienda de Navidad de Shafter",
+        },
+        "paragraphs": {
+            "en": [
+                "The Christmas Store is a one-day shop for families who are having a hard year. Neighbors, churches, and businesses collect new toys. Parents choose gifts for their children at a steep discount, so the exchange stays theirs. Shafter Healthy Start helps invite the families.",
+                "The store keeps its own website, for the date, for volunteers, and for gifts.",
+            ],
+            "es": [
+                "La Tienda de Navidad es una tienda de un solo día para familias que están pasando un año difícil. Vecinos, iglesias y negocios reúnen juguetes nuevos. Los padres eligen regalos para sus hijos con un descuento grande, de modo que el intercambio sigue siendo suyo. Shafter Healthy Start ayuda a invitar a las familias.",
+                "La tienda mantiene su propio sitio, para la fecha, para los voluntarios y para los regalos.",
+            ],
+        },
+        "link": "https://www.shafterchristmasstore.com/",
+        "link_label": {
+            "en": "Visit the Christmas Store",
+            "es": "Visitar la Tienda de Navidad",
+        },
+    },
+    {
+        "name": {
+            "en": "Shafter Little Free Library Network",
+            "es": "Red de Little Free Library de Shafter",
+        },
+        "paragraphs": {
+            "en": [
+                "The Little Free Library Network is a set of small book boxes around Shafter. A neighbor can take a book or leave one. There is no card and no account.",
+            ],
+            "es": [
+                "La red de Little Free Library es un conjunto de cajas pequeñas de libros en Shafter. Un vecino puede llevarse un libro o dejar uno. No hace falta tarjeta ni cuenta.",
+            ],
+        },
+    },
+    {
+        "name": {
+            "en": "Friends of the Shafter Library",
+            "es": "Amigos de la Biblioteca de Shafter",
+        },
+        "paragraphs": {
+            "en": [
+                "Friends of the Shafter Library support the Shafter Library & Learning Center. They help with the life of the library, including a monthly newsletter about what is happening there.",
+            ],
+            "es": [
+                "Los Amigos de la Biblioteca de Shafter apoyan el Shafter Library & Learning Center. Ayudan con la vida de la biblioteca, incluido un boletín mensual sobre lo que ocurre allí.",
+            ],
+        },
+        "link": "https://www.shafterlearning.com/friends-newsletter",
+        "link_label": {
+            "en": "Read the Friends newsletter",
+            "es": "Leer el boletín de los Amigos",
+        },
+    },
+    {
+        "name": {
+            "en": "NeighborLab",
+            "es": "NeighborLab",
+        },
+        "paragraphs": {
+            "en": ["Coming Soon!"],
+            "es": ["¡Próximamente!"],
         },
     },
 ]

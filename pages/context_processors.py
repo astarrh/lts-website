@@ -1,4 +1,4 @@
-from pages.copy import COPY, PEOPLE, POSTS, format_date
+from pages.copy import COPY, PEOPLE, POSTS, PROGRAMS, format_date
 
 
 def _lang(request):
@@ -35,10 +35,20 @@ def site(request):
         }
         for person in PEOPLE
     ]
+    programs = [
+        {
+            "name": program["name"][lang],
+            "paragraphs": program["paragraphs"][lang],
+            "link": program.get("link", ""),
+            "link_label": program.get("link_label", {}).get(lang, ""),
+        }
+        for program in PROGRAMS
+    ]
     return {
         "lang": lang,
         "t": COPY[lang],
         "people": people,
+        "programs": programs,
         "posts": localized_posts(lang),
         "show_question": request.GET.get("question", "1") != "0",
         "answered": request.COOKIES.get("answered") == "1",

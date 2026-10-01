@@ -396,6 +396,48 @@ img {
   border-left: 2px solid var(--gold);
 }
 
+.projects {
+  width: min(var(--wide), calc(100% - 2.5rem));
+}
+
+.program-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem 2rem;
+  margin-top: 2.25rem;
+}
+
+.program {
+  padding: 0;
+  border-top: 0;
+}
+
+.logo-slot {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(28, 35, 49, 0.22);
+  background: #f7f5f1;
+  color: rgba(28, 35, 49, 0.5);
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.program h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+}
+
+.program-link a {
+  text-underline-offset: 0.18em;
+}
+
+.program-link a:hover {
+  color: var(--gold);
+}
+
 .back {
   margin-top: 2rem;
 }
@@ -440,6 +482,10 @@ img {
   .site-nav {
     justify-content: flex-end;
     margin-right: 0.5rem;
+  }
+
+  .program-list {
+    grid-template-columns: 1fr 1fr;
   }
 
   .bio {

@@ -49,6 +49,29 @@ class DemoPagesTests(TestCase):
         self.assertNotContains(response, "Wheatley")
         self.assertContains(response, "Citizen of the Year")
 
+    def test_projects_page_names_the_four_programs(self):
+        response = self.client.get("/projects/")
+        self.assertContains(response, "Shafter Christmas Store")
+        self.assertContains(response, "Shafter Little Free Library Network")
+        self.assertContains(response, "Friends of the Shafter Library")
+        self.assertContains(response, "NeighborLab")
+        self.assertContains(response, "Coming Soon!")
+        self.assertContains(response, 'class="logo-slot"', count=4)
+        self.assertContains(response, "https://www.shafterchristmasstore.com/")
+        self.assertContains(response, "https://www.shafterlearning.com/friends-newsletter")
+        self.assertNotContains(response, "Día del Niño")
+        html = response.content.decode()
+        neighbor = html.split("NeighborLab", 1)[1]
+        self.assertNotIn("http", neighbor)
+
+    def test_projects_page_in_spanish(self):
+        self.client.cookies["lang"] = "es"
+        response = self.client.get("/projects/")
+        self.assertContains(response, "Proyectos")
+        self.assertContains(response, "Tienda de Navidad de Shafter")
+        self.assertContains(response, "¡Próximamente!")
+        self.assertContains(response, ">Donar<")
+
     def test_posts_are_newest_first(self):
         response = self.client.get("/posts/")
         html = response.content.decode()

@@ -52,7 +52,7 @@ The old product also has newsletters, a blog, project pages with events, a donat
 
 | In the first version | A separate effort, when its own steps are written down |
 | --- | --- |
-| Home, about, and the donor page, written with the site | The survey application: many questions, a link or a code, and reviewing a whole survey |
+| Home, about, the projects page, and the donor page, written with the site | The survey application: many questions, a link or a code, and reviewing a whole survey |
 | Posts an editor can publish | Little Free Library Network |
 | The Current Question, with start and end dates, and a readout of answers | NeighborLab |
 | On the donor page, editor-editable lines for how to give | Newsletter, a payment flow, and the Networks tool: event attendance and a private map of community relationships |
@@ -73,6 +73,8 @@ These programs stay on the list so the first version does not quietly rebuild th
 | Friends of the Shafter Library | Will have its own website. Same as the Christmas Store: a link, when the address exists. |
 | Shafter Little Free Library Network | Needs its own feature. That is a separate build, after the steps are written down. |
 | NeighborLab | Same as the Little Free Library Network. |
+
+The first version has a projects page that names these four, in a two-by-two grid, with a placeholder where each logo will go. It is written with the site, the same way home and about are. The Christmas Store links to its own website. Friends of the Shafter Library links to the newsletter they publish with the library. The Little Free Library Network is introduced there. NeighborLab is named, and its description is “Coming Soon!” Their own tools stay a later build.
 
 Día del Niño and Neighborhood Surveys are pictures on the current homepage. They are not carried over.
 

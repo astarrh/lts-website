@@ -19,6 +19,10 @@ def about(request):
     return render(request, "about.html", {"page": "about"})
 
 
+def projects(request):
+    return render(request, "projects.html", {"page": "projects"})
+
+
 def posts(request):
     return render(request, "posts.html", {"page": "posts"})
 
