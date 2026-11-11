@@ -9,12 +9,13 @@
     <div class="question-inner">
       <p class="kicker">{{ t.kicker }}</p>
       <hr class="rule">
-      <h1 id="question-prompt">{{ t.prompt }}</h1>
+      <h1 id="question-prompt">{{ question_prompt }}</h1>
       {% if answered %}
         <p class="thanks">{{ t.thanks }}</p>
       {% else %}
         <form method="post" action="{% url 'answer' %}">
           {% csrf_token %}
+          <input type="hidden" name="question" value="{{ question_id }}">
           {% if error %}<p class="form-error" role="alert">{{ t.error }}</p>{% endif %}
           <label class="visually-hidden" for="answer">{{ t.answer_label }}</label>
           <textarea id="answer" name="answer" required maxlength="4000"></textarea>

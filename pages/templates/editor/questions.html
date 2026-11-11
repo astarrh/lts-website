@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Current Question · Editor · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="editor">
+    {% include "editor/nav.html" %}
+    <h1>Current Question</h1>
+    <hr class="rule">
+    <p class="lead">A question needs a start date and an end date. Two published questions cannot cover the same days. When today falls in the range, that question is the first screen.</p>
+    <p class="editor-actions"><a class="button" href="{% url 'editor_question_new' %}">New question</a></p>
+    {% if items %}
+    <ol class="editor-list">
+      {% for item in items %}
+      <li>
+        <p class="post-date">
+          {{ item.get_status_display }}
+          {% if item.starts_on and item.ends_on %} · {{ item.starts_on|date:"N j, Y" }} – {{ item.ends_on|date:"N j, Y" }}{% endif %}
+          {% if item.starts_on and item.ends_on and item.status == "published" and item.starts_on <= today and today <= item.ends_on %} · showing today{% endif %}
+        </p>
+        <h2><a href="{% url 'editor_question' item.pk %}">{{ item.prompt_en|default:"Untitled draft"|truncatewords:16 }}</a></h2>
+        <p><a href="{% url 'editor_answers' item.pk %}">Readout</a></p>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p>No questions yet. Until one is scheduled, the site opens on the work.</p>
+    {% endif %}
+  </section>
+{% endblock %}

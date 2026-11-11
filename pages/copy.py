@@ -1,5 +1,3 @@
-from datetime import date
-
 MONTHS = {
     "en": (
         "",
@@ -58,7 +56,6 @@ COPY = {
         "lang_en_label": "English",
         "lang_es_label": "Español",
         "kicker": "Current Question",
-        "prompt": "What is one thing you want neighbors in Shafter to understand about the place you live?",
         "answer_label": "Your answer",
         "submit": "Submit",
         "thanks": "Thank you. We have your answer on this browser, so refreshing the page will not send it twice.",
@@ -93,6 +90,7 @@ COPY = {
         "photo_alt": "Neighbors and children drawing with chalk on a sidewalk in Shafter.",
         "posts_title": "Posts",
         "posts_intro": "Notes from the work, newest first.",
+        "posts_empty": "Nothing has been published yet.",
         "back_posts": "All posts",
         "missing_title": "That page is not on this site",
         "missing_body": "The link may be old. The posts we have published are listed here.",
@@ -109,7 +107,7 @@ COPY = {
         "how_lead": "Mail a check, or use the payment link we already have. Monthly gifts and one-time gifts are both welcome. This page does not charge a card.",
         "mail_label": "Mail a check to",
         "paypal": "Give through PayPal",
-        "paypal_note": "That link opens PayPal.",
+        "paypal_note": "That link opens the payment page.",
         "footer_place": "Shafter, California",
         "footer_email": "contact@listentoshafter.org",
     },
@@ -130,7 +128,6 @@ COPY = {
         "lang_en_label": "English",
         "lang_es_label": "Español",
         "kicker": "Pregunta actual",
-        "prompt": "¿Qué quiere que sus vecinos en Shafter entiendan sobre el lugar donde vive?",
         "answer_label": "Su respuesta",
         "submit": "Enviar",
         "thanks": "Gracias. Guardamos su respuesta en este navegador, así que actualizar la página no la envía otra vez.",
@@ -165,6 +162,7 @@ COPY = {
         "photo_alt": "Vecinos y niños dibujando con tiza en una banqueta de Shafter.",
         "posts_title": "Publicaciones",
         "posts_intro": "Notas del trabajo, de la más reciente a la más antigua.",
+        "posts_empty": "Todavía no hay publicaciones.",
         "back_posts": "Todas las publicaciones",
         "missing_title": "Esa página no está en este sitio",
         "missing_body": "Puede que el enlace sea viejo. Aquí están las publicaciones que sí tenemos.",
@@ -181,7 +179,7 @@ COPY = {
         "how_lead": "Envíe un cheque, o use el enlace de pago que ya tenemos. Sirven los donativos mensuales y los de una sola vez. Esta página no cobra una tarjeta.",
         "mail_label": "Envíe un cheque a",
         "paypal": "Donar por PayPal",
-        "paypal_note": "Ese enlace abre PayPal.",
+        "paypal_note": "Ese enlace abre la página de pago.",
         "footer_place": "Shafter, California",
         "footer_email": "contact@listentoshafter.org",
     },
@@ -317,43 +315,3 @@ PROGRAMS = [
     },
 ]
 
-POSTS = [
-    {
-        "slug": "what-we-ask-first",
-        "date": date(2026, 9, 18),
-        "title": {"en": "What we ask first", "es": "Lo que preguntamos primero"},
-        "paragraphs": {
-            "en": [
-                "When you open this site and a question is up, that question is the first thing you see. That is on purpose. Listen to Shafter asks before it explains itself.",
-                "The question stays up for the dates we set. If today falls outside that range, the question is simply gone, and the page starts with the work.",
-                "You can answer without an account. One answer stays with this browser, so a refresh does not file a second one.",
-            ],
-            "es": [
-                "Cuando abre este sitio y hay una pregunta, esa pregunta es lo primero que ve. Es a propósito. Listen to Shafter pregunta antes de explicarse.",
-                "La pregunta permanece durante las fechas que fijamos. Si hoy queda fuera de ese rango, la pregunta simplemente no está, y la página empieza con el trabajo.",
-                "Puede responder sin una cuenta. Una respuesta queda en este navegador, así que actualizar la página no registra una segunda.",
-            ],
-        },
-    },
-    {
-        "slug": "where-a-gift-goes",
-        "date": date(2026, 8, 4),
-        "title": {"en": "Where a gift goes", "es": "A dónde va un donativo"},
-        "paragraphs": {
-            "en": [
-                "A gift to Listen to Shafter pays for the ordinary part of listening: translation, materials, small gatherings, and the time it takes to turn what neighbors say into something a local leader can use.",
-                "It also helps with the cost of keeping the organization going. Listen to Shafter, Inc. is a 501(c)(3), and gifts are tax deductible.",
-                "The Donate button in the header opens the ways to give: a check mailed to Padre Avenue, or the payment link we already use. This site does not charge a card.",
-            ],
-            "es": [
-                "Un donativo a Listen to Shafter paga la parte ordinaria de escuchar: traducción, materiales, reuniones pequeñas, y el tiempo que toma convertir lo que dicen los vecinos en algo que un líder local pueda usar.",
-                "También ayuda con el costo de mantener la organización. Listen to Shafter, Inc. es una 501(c)(3), y los donativos son deducibles de impuestos.",
-                "El botón Donar del encabezado abre las formas de dar: un cheque enviado a Padre Avenue, o el enlace de pago que ya usamos. Este sitio no cobra una tarjeta.",
-            ],
-        },
-    },
-]
-
-ADDRESS = ("Listen To Shafter, Inc.", "553 Padre Ave.", "Shafter, CA 93263")
-
-PAYPAL_URL = "https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=S6PXTEXMBEW3S&source=url"

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Editor · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <article class="sheet">
+    <h1>Editor</h1>
+    <hr class="rule">
+    <p class="lead">Sign in to publish a post, schedule the Current Question, or update how to give.</p>
+    <form method="post" action="{% url 'editor_login' %}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ next }}">
+      {% if form.non_field_errors %}
+      <div class="form-error" role="alert">{{ form.non_field_errors }}</div>
+      {% endif %}
+      <div class="field">
+        <label for="{{ form.username.id_for_label }}">Username</label>
+        {{ form.username }}
+        {{ form.username.errors }}
+      </div>
+      <div class="field">
+        <label for="{{ form.password.id_for_label }}">Password</label>
+        {{ form.password }}
+        {{ form.password.errors }}
+      </div>
+      <div class="editor-actions">
+        <button class="button" type="submit">Sign in</button>
+      </div>
+    </form>
+  </article>
+{% endblock %}

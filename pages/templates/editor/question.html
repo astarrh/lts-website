@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}{% if question %}Edit question{% else %}New question{% endif %} · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="editor">
+    {% include "editor/nav.html" %}
+    <h1>{% if question %}Edit question{% else %}New question{% endif %}</h1>
+    <hr class="rule">
+    <p class="lead">Write the prompt in both languages. It cannot be published without a start date and an end date.</p>
+    {% if form.non_field_errors %}
+    <div class="form-error" role="alert">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <form method="post">
+      {% csrf_token %}
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.prompt_en.id_for_label }}">English prompt</label>
+          {{ form.prompt_en }}
+          {{ form.prompt_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.prompt_es.id_for_label }}">Spanish prompt</label>
+          {{ form.prompt_es }}
+          {{ form.prompt_es.errors }}
+        </div>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.starts_on.id_for_label }}">Start date</label>
+          {{ form.starts_on }}
+          {{ form.starts_on.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.ends_on.id_for_label }}">End date</label>
+          {{ form.ends_on }}
+          {{ form.ends_on.errors }}
+        </div>
+      </div>
+      <div class="editor-actions">
+        {% if question and question.status == "published" %}
+        <button class="button" type="submit" name="action" value="save">Save</button>
+        {% else %}
+        <button class="button button-quiet" type="submit" name="action" value="draft">Save draft</button>
+        <button class="button" type="submit" name="action" value="publish">Publish</button>
+        {% endif %}
+      </div>
+    </form>
+    {% if question and question.status == "published" %}
+    <form method="post" action="{% url 'editor_question_unpublish' question.pk %}">
+      {% csrf_token %}
+      <button class="button button-quiet" type="submit">Take down</button>
+    </form>
+    {% endif %}
+    {% if question %}
+    <p class="back"><a href="{% url 'editor_answers' question.pk %}">Open the readout</a></p>
+    {% endif %}
+  </section>
+{% endblock %}

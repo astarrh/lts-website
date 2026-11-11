@@ -18,13 +18,16 @@
     <p>{{ t.how_lead }}</p>
     <div class="address">
       <p class="mail-label">{{ t.mail_label }}</p>
-      {% for line in address %}
+      {% for line in giving.address %}
       <p>{{ line }}</p>
       {% endfor %}
     </div>
+    {% if giving.check_note %}<p>{{ giving.check_note }}</p>{% endif %}
+    {% if giving.payment_url %}
     <p class="form-actions">
-      <a class="button" href="{{ paypal_url }}" rel="noopener">{{ t.paypal }}</a>
+      <a class="button" href="{{ giving.payment_url }}" rel="noopener noreferrer">{{ giving.payment_label }}</a>
     </p>
     <p class="note">{{ t.paypal_note }}</p>
+    {% endif %}
   </article>
 {% endblock %}

@@ -22,6 +22,9 @@
       <a href="{% url 'posts' %}" {% if page == "posts" %}aria-current="page"{% endif %}>{{ t.nav_posts }}</a>
     </nav>
     <div class="header-tools">
+      {% if request.user.is_staff %}
+      <a class="editor-link" href="{% url 'editor_home' %}">Editor</a>
+      {% endif %}
       <div class="lang" role="group" aria-label="{{ t.lang_en_label }} / {{ t.lang_es_label }}">
         <a href="{% url 'set_language' %}?lang=en&amp;next={{ request.get_full_path|urlencode }}" {% if lang == "en" %}aria-current="true"{% endif %} lang="en" aria-label="{{ t.lang_en_label }}">EN</a>
         <a href="{% url 'set_language' %}?lang=es&amp;next={{ request.get_full_path|urlencode }}" {% if lang == "es" %}aria-current="true"{% endif %} lang="es" aria-label="{{ t.lang_es_label }}">ES</a>

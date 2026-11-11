@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}How to give · Editor · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="editor">
+    {% include "editor/nav.html" %}
+    <h1>How to give</h1>
+    <hr class="rule">
+    <p class="lead">These are the only lines on the donor page an editor can change. Put each line of the address on its own line. A draft stays off the public page until you publish both languages.</p>
+    {% if form.non_field_errors %}
+    <div class="form-error" role="alert">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <form method="post">
+      {% csrf_token %}
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.draft_address_en.id_for_label }}">English address</label>
+          {{ form.draft_address_en }}
+          {{ form.draft_address_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.draft_address_es.id_for_label }}">Spanish address</label>
+          {{ form.draft_address_es }}
+          {{ form.draft_address_es.errors }}
+        </div>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.draft_check_note_en.id_for_label }}">English note about the check</label>
+          {{ form.draft_check_note_en }}
+          {{ form.draft_check_note_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.draft_check_note_es.id_for_label }}">Spanish note about the check</label>
+          {{ form.draft_check_note_es }}
+          {{ form.draft_check_note_es.errors }}
+        </div>
+      </div>
+      <div class="field">
+        <label for="{{ form.draft_payment_url.id_for_label }}">Payment link</label>
+        {{ form.draft_payment_url }}
+        {{ form.draft_payment_url.errors }}
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.draft_payment_label_en.id_for_label }}">English label for the link</label>
+          {{ form.draft_payment_label_en }}
+          {{ form.draft_payment_label_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.draft_payment_label_es.id_for_label }}">Spanish label for the link</label>
+          {{ form.draft_payment_label_es }}
+          {{ form.draft_payment_label_es.errors }}
+        </div>
+      </div>
+      <div class="editor-actions">
+        <button class="button button-quiet" type="submit" name="action" value="draft">Save draft</button>
+        <button class="button" type="submit" name="action" value="publish">Publish</button>
+      </div>
+    </form>
+    <p class="back"><a href="{% url 'donate' %}">View the donor page</a></p>
+  </section>
+{% endblock %}

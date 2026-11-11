@@ -7,6 +7,9 @@
     <p class="post-date">{{ post.date }}</p>
     <h1>{{ post.title }}</h1>
     <hr class="rule">
+    {% if post.image %}
+    <img class="post-photo" src="{{ post.image }}" alt="{{ post.image_alt }}">
+    {% endif %}
     {% for paragraph in post.paragraphs %}
     <p>{{ paragraph }}</p>
     {% endfor %}

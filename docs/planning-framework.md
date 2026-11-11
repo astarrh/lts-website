@@ -192,12 +192,15 @@ An editor can sign in and do the three tasks in decision 2, and can update the h
 
 The survey application, Little Free Library Network, and NeighborLab are separate builds. Each one starts when its steps are written down.
 
-## Before the first build
+## Where the first build stands
 
-- [ ] Decision 2 stands.
-- [ ] Decision 3 stands, including the separate-effort column.
-- [ ] Decision 4 stands, including the how-to-give lines as the only editable part of that page, or you already have a payment link those lines should use.
-- [ ] Decision 5 stands, or Spanish is explicitly optional.
-- [ ] Decision 6 stands, or you have named a different gold.
-- [ ] Decision 8 stands.
+The repository is the first version. Decisions 2, 3, 4, 5, and 8 are in the code as written here. Decision 6 is in the code except the typefaces and the logo: Source Serif 4 and Source Sans 3 are stand-ins, and each program still has an empty logo box. Decision 9, the web host, is still open. GitHub is still the intended source repository.
+
+- [x] Decision 2 stands. The editor can publish a post, schedule the Current Question, open the readout, and download the spreadsheet.
+- [x] Decision 3 stands, including the separate-effort column. Little Free Library tools, NeighborLab, the survey application, and Networks are not in this site.
+- [x] Decision 4 stands. The donor page does not charge a card. The editor can change the address, the check note, and the payment link. The page starts with the PayPal link the old site already used.
+- [x] Decision 5 stands. Spanish is required before a post, a question, or a how-to-give change is published. A draft can be saved with one language missing.
+- [x] Decision 6 stands for color and layout. Typefaces and the logo are still open.
+- [x] Decision 8 stands. This site starts with no imported answers and no resident passwords.
 - [ ] The Spaces key, database password, mailbox password, and Django secret from the old repository have been rotated, and that repository is private.
+- [ ] A web host is chosen. Until then the site runs locally, with SQLite, and uses PostgreSQL when `DATABASE_URL` is set.

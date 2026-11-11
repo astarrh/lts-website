@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Readout · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="editor">
+    {% include "editor/nav.html" %}
+    <h1>Readout</h1>
+    <hr class="rule">
+    <p class="lead">{{ question.prompt_en }}</p>
+    {% if question.starts_on and question.ends_on %}
+    <p class="post-date">{{ question.starts_on|date:"N j, Y" }} – {{ question.ends_on|date:"N j, Y" }}</p>
+    {% endif %}
+    <p class="editor-actions"><a class="button" href="{% url 'editor_answers_csv' question.pk %}">Download spreadsheet</a></p>
+    {% if answers %}
+    <ol class="editor-list">
+      {% for answer in answers %}
+      <li>
+        <p class="post-date">{{ answer.created_at|date:"N j, Y, P" }} Pacific</p>
+        <p>{{ answer.body }}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p>No answers yet.</p>
+    {% endif %}
+    <p class="back"><a href="{% url 'editor_question' question.pk %}">Back to the question</a></p>
+  </section>
+{% endblock %}

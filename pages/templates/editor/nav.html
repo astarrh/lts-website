@@ -1,0 +1,13 @@
+<nav class="editor-nav" aria-label="Editor">
+  <a href="{% url 'editor_home' %}" {% if request.resolver_match.url_name == "editor_home" %}aria-current="page"{% endif %}>Overview</a>
+  <a href="{% url 'editor_posts' %}" {% if "post" in request.resolver_match.url_name %}aria-current="page"{% endif %}>Posts</a>
+  <a href="{% url 'editor_questions' %}" {% if "question" in request.resolver_match.url_name or "answer" in request.resolver_match.url_name %}aria-current="page"{% endif %}>Current Question</a>
+  <a href="{% url 'editor_giving' %}" {% if request.resolver_match.url_name == "editor_giving" %}aria-current="page"{% endif %}>How to give</a>
+</nav>
+{% if messages %}
+<ul class="editor-messages">
+  {% for message in messages %}
+  <li role="status">{{ message }}</li>
+  {% endfor %}
+</ul>
+{% endif %}

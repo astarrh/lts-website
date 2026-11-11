@@ -1,4 +1,6 @@
-from pages.copy import COPY, PEOPLE, POSTS, PROGRAMS, format_date
+from pages.copy import COPY, PEOPLE, PROGRAMS
+from pages.models import Answer, Post, question_on, today
+from pages.present import READER_COOKIE, present_post
 
 
 def _lang(request):
@@ -6,24 +8,18 @@ def _lang(request):
     return lang if lang in COPY else "en"
 
 
-def localized_posts(lang):
-    posts = []
-    for post in POSTS:
-        paragraphs = post["paragraphs"][lang]
-        posts.append(
-            {
-                "slug": post["slug"],
-                "date": format_date(post["date"], lang),
-                "title": post["title"][lang],
-                "paragraphs": paragraphs,
-                "excerpt": paragraphs[0],
-            }
-        )
-    return posts
+def _answered(request, question):
+    if question is None:
+        return False
+    token = request.COOKIES.get(READER_COOKIE, "")
+    if not token:
+        return False
+    return Answer.objects.filter(question=question, reader=token).exists()
 
 
 def site(request):
     lang = _lang(request)
+    question = question_on(today())
     people = [
         {
             "name": person["name"],
@@ -44,12 +40,23 @@ def site(request):
         }
         for program in PROGRAMS
     ]
+    posts = [
+        present_post(post, lang)
+        for post in Post.objects.filter(status=Post.PUBLISHED).order_by("-published_at", "-id")
+    ]
+    prompt = ""
+    question_id = None
+    if question is not None:
+        prompt = question.prompt_es if lang == "es" else question.prompt_en
+        question_id = question.pk
     return {
         "lang": lang,
         "t": COPY[lang],
         "people": people,
         "programs": programs,
-        "posts": localized_posts(lang),
-        "show_question": request.GET.get("question", "1") != "0",
-        "answered": request.COOKIES.get("answered") == "1",
+        "posts": posts,
+        "show_question": question is not None,
+        "question_prompt": prompt,
+        "question_id": question_id,
+        "answered": _answered(request, question),
     }

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Editor · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="editor">
+    {% include "editor/nav.html" %}
+    <h1>Editor</h1>
+    <hr class="rule">
+    <p class="lead">Three jobs, and the lines on the donor page that say how to give. Everything else on the site is part of the build.</p>
+    <ol class="editor-tasks">
+      <li>
+        <h2><a href="{% url 'editor_posts' %}">Posts</a></h2>
+        <p>Title, body, one photo, and Spanish. Save a draft, then publish. {{ post_count }} saved.</p>
+      </li>
+      <li>
+        <h2><a href="{% url 'editor_questions' %}">Current Question</a></h2>
+        <p>A prompt in English and Spanish, with a start date and an end date. {{ question_count }} saved.</p>
+      </li>
+      <li>
+        <h2><a href="{% url 'editor_giving' %}">How to give</a></h2>
+        <p>The mailing address, the note about a check, and the payment link. What a gift supports stays as it was written.</p>
+      </li>
+    </ol>
+    <form method="post" action="{% url 'editor_logout' %}">
+      {% csrf_token %}
+      <button class="button button-quiet" type="submit">Log out</button>
+    </form>
+  </section>
+{% endblock %}

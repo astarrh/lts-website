@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}{% if post %}Edit post{% else %}New post{% endif %} · Listen to Shafter{% endblock %}
+
+{% block content %}
+  <section class="editor">
+    {% include "editor/nav.html" %}
+    <h1>{% if post %}Edit post{% else %}New post{% endif %}</h1>
+    <hr class="rule">
+    <p class="lead">English and Spanish sit side by side. Each line of the body becomes its own paragraph. One photo is enough.</p>
+    {% if form.non_field_errors %}
+    <div class="form-error" role="alert">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <form method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.title_en.id_for_label }}">English title</label>
+          {{ form.title_en }}
+          {{ form.title_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.title_es.id_for_label }}">Spanish title</label>
+          {{ form.title_es }}
+          {{ form.title_es.errors }}
+        </div>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.body_en.id_for_label }}">English body</label>
+          {{ form.body_en }}
+          {{ form.body_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.body_es.id_for_label }}">Spanish body</label>
+          {{ form.body_es }}
+          {{ form.body_es.errors }}
+        </div>
+      </div>
+      <div class="field">
+        <label for="{{ form.image.id_for_label }}">Photo</label>
+        {{ form.image }}
+        {{ form.image.errors }}
+        {% if post and post.image %}
+        <img class="editor-photo" src="{{ post.image.url }}" alt="">
+        {% endif %}
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="{{ form.image_alt_en.id_for_label }}">English description of the photo</label>
+          {{ form.image_alt_en }}
+          {{ form.image_alt_en.errors }}
+        </div>
+        <div class="field">
+          <label for="{{ form.image_alt_es.id_for_label }}">Spanish description of the photo</label>
+          {{ form.image_alt_es }}
+          {{ form.image_alt_es.errors }}
+        </div>
+      </div>
+      {% if post and post.image %}
+      <div class="field check">
+        <label for="{{ form.remove_image.id_for_label }}">{{ form.remove_image }} Remove the photo</label>
+      </div>
+      {% endif %}
+      <div class="editor-actions">
+        {% if post and post.status == "published" %}
+        <button class="button" type="submit" name="action" value="save">Save</button>
+        {% else %}
+        <button class="button button-quiet" type="submit" name="action" value="draft">Save draft</button>
+        <button class="button" type="submit" name="action" value="publish">Publish</button>
+        {% endif %}
+      </div>
+    </form>
+    {% if post and post.status == "published" %}
+    <form method="post" action="{% url 'editor_post_unpublish' post.pk %}">
+      {% csrf_token %}
+      <button class="button button-quiet" type="submit">Unpublish</button>
+    </form>
+    {% if post.slug %}
+    <p class="back"><a href="{% url 'post' post.slug %}">View on the site</a></p>
+    {% endif %}
+    {% endif %}
+  </section>
+{% endblock %}
