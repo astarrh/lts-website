@@ -125,9 +125,18 @@ img {
 
 .wordmark {
   grid-area: brand;
-  color: var(--white);
+  display: block;
+  width: 8.5rem;
+  line-height: 0;
   text-decoration: none;
-  font-size: 1.35rem;
+}
+
+.wordmark img,
+.footer-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: invert(1);
 }
 
 .site-nav {
@@ -639,8 +648,14 @@ img {
   margin: 0 auto;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 1.75rem;
-  align-items: baseline;
+  gap: 0.75rem 1.75rem;
+  align-items: center;
+}
+
+.footer-logo {
+  display: block;
+  width: 8.5rem;
+  line-height: 0;
 }
 
 .footer-name,
@@ -668,6 +683,11 @@ img {
   .site-nav {
     justify-content: flex-end;
     margin-right: 0.5rem;
+  }
+
+  .wordmark,
+  .footer-logo {
+    width: 11rem;
   }
 
   .projects {

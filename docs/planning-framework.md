@@ -134,7 +134,7 @@ The gold is `#C4A35A`, a muted shade rather than a bright yellow. It shows up in
 
 The page background is white. Photography, when a page has any, is a picture you have rights to. The current homepage images are not reused.
 
-One typeface for headings and one for text are still open. So is the logo, if you still use one.
+One typeface for headings and one for text are still open. The organization logo is the megaphone mark from the previous site. It sits in the header and the footer. The four program logos are still empty boxes.
 
 The homepage has two finished shapes. With a Current Question, the first screen is the prompt and the answer field, in the navy, and the rest of the site follows. The header, with the Donate button, stays above that screen. With no Current Question, that screen is gone and the page begins with the work. Posts are ordinary reading pages, listed newest first. Home, the donor page, and a post share one reading shape. The about page keeps its own sequence. A published post uses that reading shape, so it looks like the draft.
 
@@ -194,13 +194,13 @@ The survey application, Little Free Library Network, and NeighborLab are separat
 
 ## Where the first build stands
 
-The repository is the first version. Decisions 2, 3, 4, 5, and 8 are in the code as written here. Decision 6 is in the code except the typefaces and the logo: Source Serif 4 and Source Sans 3 are stand-ins, and each program still has an empty logo box. Decision 9, the web host, is still open. GitHub is still the intended source repository.
+The repository is the first version. Decisions 2, 3, 4, 5, and 8 are in the code as written here. Decision 6 is in the code except the typefaces: Source Serif 4 and Source Sans 3 are stand-ins. The organization logo is the megaphone mark. Each program still has an empty logo box. Decision 9, the web host, is still open. GitHub is still the intended source repository.
 
 - [x] Decision 2 stands. The editor can publish a post, schedule the Current Question, open the readout, and download the spreadsheet.
 - [x] Decision 3 stands, including the separate-effort column. Little Free Library tools, NeighborLab, the survey application, and Networks are not in this site.
 - [x] Decision 4 stands. The donor page does not charge a card. The editor can change the address, the check note, and the payment link. The page starts with the PayPal link the old site already used.
 - [x] Decision 5 stands. Spanish is required before a post, a question, or a how-to-give change is published. A draft can be saved with one language missing.
-- [x] Decision 6 stands for color and layout. Typefaces and the logo are still open.
+- [x] Decision 6 stands for color, layout, and the organization logo. Typefaces are still open. Program logos are still empty boxes.
 - [x] Decision 8 stands. This site starts with no imported answers and no resident passwords.
 - [ ] The Spaces key, database password, mailbox password, and Django secret from the old repository have been rotated, and that repository is private.
 - [ ] A web host is chosen. Until then the site runs locally, with SQLite, and uses PostgreSQL when `DATABASE_URL` is set.

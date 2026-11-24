@@ -4,7 +4,7 @@ The first version of the new Listen to Shafter site. Residents can read the work
 
 The decisions are in [docs/planning-framework.md](docs/planning-framework.md). The 2018–2022 application stays in the private Bitbucket repository `astarrh/listen` as reference. Do not copy its settings or fixture file into this project.
 
-Typefaces are stand-ins (Source Serif 4 and Source Sans 3). The colors are navy `#1C2331` and gold `#C4A35A`. Program logos are empty boxes until the real artwork is chosen. The web host is still an open decision.
+Typefaces are stand-ins (Source Serif 4 and Source Sans 3). The colors are navy `#1C2331` and gold `#C4A35A`. The header and footer use the megaphone logo from the previous site. Program logos are empty boxes until that artwork is chosen. The web host is still an open decision.
 
 ## Run it locally
 

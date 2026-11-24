@@ -37,6 +37,8 @@ class PublicSiteTests(TestCase):
         self.assertNotContains(response, "Current Question")
         self.assertContains(response, "We ask before we tell")
         self.assertContains(response, ">Donate<")
+        self.assertContains(response, 'alt="Listen to Shafter"', count=2)
+        self.assertContains(response, "/static/img/logo.svg", count=2)
         self.assertNotContains(response, "check back")
 
     def test_scheduled_question_takes_the_first_screen(self):
