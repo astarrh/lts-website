@@ -35,7 +35,7 @@ class PublicSiteTests(TestCase):
     def test_home_opens_on_the_work_when_no_question_covers_today(self):
         response = self.client.get("/")
         self.assertNotContains(response, "Current Question")
-        self.assertContains(response, "We ask before we tell")
+        self.assertContains(response, "civic participation is necessary")
         self.assertContains(response, ">Donate<")
         self.assertContains(response, 'alt="Listen to Shafter"', count=2)
         self.assertContains(response, "/static/img/logo.svg", count=2)

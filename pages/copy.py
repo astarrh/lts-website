@@ -48,7 +48,7 @@ COPY = {
         "nav_about": "About",
         "nav_posts": "Posts",
         "projects_title": "Projects",
-        "projects_intro": "Listen to Shafter works through four programs. This page is where to find them.",
+        "projects_intro": "Listen to Shafter currently operates a few long-term programs.",
         "logo_placeholder": "Logo",
         "donate": "Donate",
         "lang_en": "EN",
@@ -62,31 +62,31 @@ COPY = {
         "error": "Write an answer before submitting.",
         "work_title": "The work",
         "home_title": "Listen to Shafter",
-        "intro": "Listen to Shafter was founded in 2018. We ask before we tell. Work on literacy, education, and public participation takes shape from conversations with neighbors.",
+        "intro": "Listen to Shafter was founded in 2018 with the idea that civic participation is necessary for lasting positive change in our community. Our own work on literacy, education, and public participation takes shape from our conversations with our neighbors. Our long-term work revolves around the following aims:",
         "aims": [
             (
-                "Name community strengths",
-                "What is already good about Shafter, so those strengths get used.",
+                "Name Community Strengths",
+                "Understanding what is already good about Shafter gives us a place to start from.",
             ),
             (
-                "Support local leaders",
-                "Clearer information for people making decisions here.",
+                "Support Local Leaders",
+                "Helping to provide clearer information for people making decisions for our town.",
             ),
             (
-                "Name hardships",
-                "The difficulties residents are living with, in their own words.",
+                "Recognize Hardships",
+                "Refusing to shy away from the difficulties residents are living with and having conversations about what could be improved.",
             ),
             (
-                "Connect people who want to help",
-                "Neighbors, and anyone ready to take part.",
+                "Connecting Helpers",
+                "Bringing together neighbors, students, volunteers, and anyone ready to take part.",
             ),
             (
-                "Listen to businesses",
-                "What shop owners and employers see from where they work.",
+                "Listen to Businesses",
+                "Our shop owners have unique perspectives on the community and the challenges it is facing.",
             ),
         ],
         "about_title": "About",
-        "mission": "Listen to Shafter was founded in 2018. We work on literacy and education for children and young people, and on public participation for teens and adults. Programs start in conversation with neighbors, and they stay tied to what those conversations show.",
+        "mission": "Listen to Shafter was founded in 2018. We work on literacy and education for children and young people, and on public participation for teens and adults. Programs emerge from, and are regulated by, conversations we have with our neighbors.",
         "photo_alt": "Neighbors and children drawing with chalk on a sidewalk in Shafter.",
         "posts_title": "Posts",
         "posts_intro": "Notes from the work, newest first.",
@@ -99,7 +99,7 @@ COPY = {
         "supports_title": "What a gift supports",
         "supports": [
             "Turning conversations with neighbors into information local leaders can use.",
-            "Reaching more people who live and work here, including translation and ways to take part.",
+            "Developing innovative ways to connect with more people who live and work here.",
             "The ordinary cost of running Listen to Shafter.",
         ],
         "tax": "Listen to Shafter, Inc. is a registered 501(c)(3). Gifts are tax deductible.",
@@ -120,7 +120,7 @@ COPY = {
         "nav_about": "Nosotros",
         "nav_posts": "Publicaciones",
         "projects_title": "Proyectos",
-        "projects_intro": "Listen to Shafter trabaja a través de cuatro programas. Esta página es donde se encuentran.",
+        "projects_intro": "Actualmente, Listen to Shafter mantiene algunos programas a largo plazo.",
         "logo_placeholder": "Logo",
         "donate": "Donar",
         "lang_en": "EN",
@@ -134,31 +134,31 @@ COPY = {
         "error": "Escriba una respuesta antes de enviar.",
         "work_title": "El trabajo",
         "home_title": "Listen to Shafter",
-        "intro": "Listen to Shafter se fundó en 2018. Preguntamos antes de explicar. El trabajo de alfabetización, educación y participación pública toma forma a partir de conversaciones con los vecinos.",
+        "intro": "Listen to Shafter se fundó en 2018 con la idea de que la participación cívica es necesaria para lograr un cambio positivo y duradero en nuestra comunidad. Nuestro trabajo de alfabetización, educación y participación pública toma forma a partir de nuestras conversaciones con los vecinos. Nuestro trabajo a largo plazo gira en torno a los siguientes objetivos:",
         "aims": [
             (
                 "Nombrar las fortalezas de la comunidad",
-                "Lo que ya es bueno en Shafter, para que esas fortalezas se usen.",
+                "Entender lo que ya es bueno en Shafter nos da un punto de partida.",
             ),
             (
                 "Apoyar a quienes lideran localmente",
-                "Información más clara para las personas que toman decisiones aquí.",
+                "Ayudar a ofrecer información más clara a las personas que toman decisiones para nuestro pueblo.",
             ),
             (
-                "Nombrar las dificultades",
-                "Lo que los residentes están viviendo, en sus propias palabras.",
+                "Reconocer las dificultades",
+                "No evitar las dificultades que viven los residentes y conversar sobre lo que se podría mejorar.",
             ),
             (
-                "Conectar a quien quiere ayudar",
-                "Vecinos, y cualquier persona lista para participar.",
+                "Conectar a quienes ayudan",
+                "Reunir a vecinos, estudiantes, voluntarios y cualquier persona lista para participar.",
             ),
             (
                 "Escuchar a los negocios",
-                "Lo que ven quienes tienen una tienda o emplean gente en el pueblo.",
+                "Los dueños de nuestros negocios tienen perspectivas únicas sobre la comunidad y los retos que enfrenta.",
             ),
         ],
         "about_title": "Nosotros",
-        "mission": "Listen to Shafter se fundó en 2018. Trabajamos en la alfabetización y la educación de niños y jóvenes, y en la participación pública de adolescentes y adultos. Los programas nacen de la conversación con los vecinos, y se mantienen atados a lo que esas conversaciones muestran.",
+        "mission": "Listen to Shafter se fundó en 2018. Trabajamos en la alfabetización y la educación de niños y jóvenes, y en la participación pública de adolescentes y adultos. Los programas nacen de las conversaciones que tenemos con nuestros vecinos, y se guían por ellas.",
         "photo_alt": "Vecinos y niños dibujando con tiza en una banqueta de Shafter.",
         "posts_title": "Publicaciones",
         "posts_intro": "Notas del trabajo, de la más reciente a la más antigua.",
@@ -171,7 +171,7 @@ COPY = {
         "supports_title": "Lo que apoya un donativo",
         "supports": [
             "Convertir las conversaciones con los vecinos en información que los líderes locales puedan usar.",
-            "Llegar a más personas que viven y trabajan aquí, incluida la traducción y las formas de participar.",
+            "Desarrollar formas innovadoras de conectar con más personas que viven y trabajan aquí.",
             "El costo ordinario de mantener Listen to Shafter.",
         ],
         "tax": "Listen to Shafter, Inc. es una organización 501(c)(3). Los donativos son deducibles de impuestos.",
@@ -191,8 +191,8 @@ PEOPLE = [
         "role": {"en": "Co-founder and director", "es": "Cofundadora y directora"},
         "image": "photo/bio_katie.jpg",
         "alt": {
-            "en": "Katie Wiebe outside a corrugated building.",
-            "es": "Katie Wiebe afuera de un edificio de lámina.",
+            "en": "Katie Wiebe.",
+            "es": "Katie Wiebe.",
         },
         "flip": False,
         "paragraphs": {
@@ -256,11 +256,11 @@ PROGRAMS = [
         },
         "paragraphs": {
             "en": [
-                "The Christmas Store is a one-day shop for families who are having a hard year. Neighbors, churches, and businesses collect new toys. Parents choose gifts for their children at a steep discount, so the exchange stays theirs. Shafter Healthy Start helps invite the families.",
+                "The Christmas Store is a one-day shop for families who are having a hard year. Neighbors, churches, and businesses collect new toys for parents to select as gifts for their children at a steep discount.",
                 "The store keeps its own website, for the date, for volunteers, and for gifts.",
             ],
             "es": [
-                "La Tienda de Navidad es una tienda de un solo día para familias que están pasando un año difícil. Vecinos, iglesias y negocios reúnen juguetes nuevos. Los padres eligen regalos para sus hijos con un descuento grande, de modo que el intercambio sigue siendo suyo. Shafter Healthy Start ayuda a invitar a las familias.",
+                "La Tienda de Navidad es una tienda de un solo día para familias que están pasando un año difícil. Vecinos, iglesias y negocios reúnen juguetes nuevos para que los padres elijan regalos para sus hijos con un descuento grande.",
                 "La tienda mantiene su propio sitio, para la fecha, para los voluntarios y para los regalos.",
             ],
         },
@@ -277,10 +277,10 @@ PROGRAMS = [
         },
         "paragraphs": {
             "en": [
-                "The Little Free Library Network is a set of small book boxes around Shafter. A neighbor can take a book or leave one. There is no card and no account.",
+                "The Little Free Library Network is a set of small book boxes around Shafter. Anyone may take or leave books as they wish.",
             ],
             "es": [
-                "La red de Little Free Library es un conjunto de cajas pequeñas de libros en Shafter. Un vecino puede llevarse un libro o dejar uno. No hace falta tarjeta ni cuenta.",
+                "La red de Little Free Library es un conjunto de cajas pequeñas de libros en Shafter. Cualquier persona puede llevarse o dejar libros cuando quiera.",
             ],
         },
     },
