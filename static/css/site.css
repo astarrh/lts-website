@@ -134,7 +134,7 @@ img {
 .wordmark img,
 .footer-logo img {
   display: block;
-  width: 100%;
+  width: 80%;
   height: auto;
   filter: invert(1);
 }
@@ -428,7 +428,7 @@ img {
 
 .program {
   display: grid;
-  grid-template-columns: 6.5rem 1fr;
+  grid-template-columns: 1fr;
   gap: 0.75rem;
   align-items: start;
   padding: 0;
@@ -711,7 +711,6 @@ img {
   }
 
   .program {
-    grid-template-columns: 8.5rem 1fr;
     gap: 0.9rem;
   }
 

@@ -61,7 +61,7 @@ COPY = {
         "thanks": "Thank you. We have your answer on this browser, so refreshing the page will not send it twice.",
         "error": "Write an answer before submitting.",
         "work_title": "The work",
-        "home_title": "Listen to Shafter",
+        "home_title": "Our Organization",
         "intro": "Listen to Shafter was founded in 2018 with the idea that civic participation is necessary for lasting positive change in our community. Our own work on literacy, education, and public participation takes shape from our conversations with our neighbors. Our long-term work revolves around the following aims:",
         "aims": [
             (
@@ -133,7 +133,7 @@ COPY = {
         "thanks": "Gracias. Guardamos su respuesta en este navegador, así que actualizar la página no la envía otra vez.",
         "error": "Escriba una respuesta antes de enviar.",
         "work_title": "El trabajo",
-        "home_title": "Listen to Shafter",
+        "home_title": "Nuestra organización",
         "intro": "Listen to Shafter se fundó en 2018 con la idea de que la participación cívica es necesaria para lograr un cambio positivo y duradero en nuestra comunidad. Nuestro trabajo de alfabetización, educación y participación pública toma forma a partir de nuestras conversaciones con los vecinos. Nuestro trabajo a largo plazo gira en torno a los siguientes objetivos:",
         "aims": [
             (

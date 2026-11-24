@@ -10,7 +10,6 @@
     <div class="program-list">
       {% for program in programs %}
       <article class="program">
-        <div class="logo-slot" aria-hidden="true">{{ t.logo_placeholder }}</div>
         <div class="program-copy">
           <h2>{{ program.name }}</h2>
           {% for paragraph in program.paragraphs %}

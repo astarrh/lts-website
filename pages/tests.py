@@ -115,7 +115,7 @@ class PublicSiteTests(TestCase):
         self.assertContains(response, "Friends of the Shafter Library")
         self.assertContains(response, "NeighborLab")
         self.assertContains(response, "Coming Soon!")
-        self.assertContains(response, 'class="logo-slot"', count=4)
+        self.assertNotContains(response, 'class="logo-slot"')
         self.assertContains(response, "https://www.shafterchristmasstore.com/")
         self.assertContains(response, "https://www.shafterlearning.com/friends-newsletter")
         self.assertNotContains(response, "Día del Niño")
