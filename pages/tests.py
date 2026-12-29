@@ -37,8 +37,11 @@ class PublicSiteTests(TestCase):
         self.assertNotContains(response, "Current Question")
         self.assertContains(response, "civic participation is necessary")
         self.assertContains(response, ">Donate<")
-        self.assertContains(response, 'alt="Listen to Shafter"', count=2)
-        self.assertContains(response, "/static/img/logo.svg", count=2)
+        self.assertContains(response, 'alt="Listen to Shafter"', count=3)
+        self.assertContains(response, "/static/img/logo.svg", count=3)
+        self.assertContains(response, 'class="home-logo"')
+        html = response.content.decode()
+        self.assertLess(html.find('class="home-logo"'), html.find("<h1>Our Organization</h1>"))
         self.assertNotContains(response, "check back")
 
     def test_scheduled_question_takes_the_first_screen(self):
@@ -48,6 +51,7 @@ class PublicSiteTests(TestCase):
         self.assertContains(response, "What should neighbors know?")
         self.assertContains(response, "<textarea")
         self.assertContains(response, ">Donate<")
+        self.assertNotContains(response, 'class="home-logo"')
 
     def test_a_question_outside_today_stays_off_the_home_page(self):
         schedule("An old question", self.today - timedelta(days=10), self.today - timedelta(days=2))
@@ -95,7 +99,7 @@ class PublicSiteTests(TestCase):
         response = self.client.post("/answer/", {"answer": "   ", "question": question.pk})
         self.assertRedirects(response, "/?error=1")
         home = self.client.get("/?error=1")
-        self.assertContains(home, "Write an answer")
+        self.assertContains(home, "Enter your answer")
         self.assertContains(home, "<textarea")
         self.assertEqual(Answer.objects.count(), 0)
 
@@ -172,7 +176,7 @@ class PublicSiteTests(TestCase):
         response = self.client.get("/donate/")
         self.assertContains(response, "553 Padre Ave.")
         self.assertContains(response, "paypal.com")
-        self.assertContains(response, "does not charge a card")
+        self.assertContains(response, "use the payment link below")
         self.assertContains(response, "Make the check payable")
 
 
